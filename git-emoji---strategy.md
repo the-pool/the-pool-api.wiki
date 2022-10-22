@@ -1,6 +1,3 @@
-git emoji
-  strategy
-
 Create ✨ 새 기능
 
 Update ♻ 코드 리팩토링
