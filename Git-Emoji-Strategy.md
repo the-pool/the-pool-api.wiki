@@ -4,7 +4,7 @@ Update ♻ 코드 리팩토링
 
 Delete 🔥 코드 / 파일 삭제
 
-bugfix 🐛 버그 수정
+bugfix 🐛 버그 수정 및 충돌 해결
 
 merge 🔀 브랜치 합병
 
